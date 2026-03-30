@@ -13,7 +13,7 @@
         rust = pkgs.rust-bin.stable.latest.default;
       in {
         default = pkgs.rustPlatform.buildRustPackage {
-          pname = "zos-plugin-PLUGIN_NAME";
+          pname = "zos-plugin-solana-airdrop";
           version = "0.2.0";
           src = ./.;
           cargoLock.lockFile = ./Cargo.lock;
